@@ -6,32 +6,35 @@
 
 | Total Problems | Topics |
 |---|---|
-| 124 | 20 |
+| 138 | 23 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
+- [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (21)
+- [brute force](#brute-force) (24)
 - [constructive algorithms](#constructive-algorithms) (18)
-- [data structures](#data-structures) (2)
+- [data structures](#data-structures) (5)
 - [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (9)
+- [dp](#dp) (10)
+- [dsu](#dsu) (1)
 - [expression parsing](#expression-parsing) (2)
 - [games](#games) (4)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (46)
+- [greedy](#greedy) (51)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (37)
-- [math](#math) (57)
+- [implementation](#implementation) (42)
+- [interactive](#interactive) (1)
+- [math](#math) (62)
 - [number theory](#number-theory) (12)
 - [schedules](#schedules) (2)
-- [sortings](#sortings) (11)
-- [strings](#strings) (14)
-- [two pointers](#two-pointers) (1)
+- [sortings](#sortings) (13)
+- [strings](#strings) (18)
+- [two pointers](#two-pointers) (2)
 
 ---
 
@@ -40,6 +43,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/158/A%20-%20Next%20Round/solution.cpp) |
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| undefined460 | [Plural Form of Nouns](https://codeforces.com/contest/undefined/problem/460) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/undefined/460%20-%20Plural%20Form%20of%20Nouns/solution.cpp) |
 
 ### binary search
 
@@ -67,6 +76,8 @@
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
 | 1512A | [Spy Detected!](https://codeforces.com/contest/1512/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1512/A%20-%20Spy%20Detected!/solution.cpp) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.cpp) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
+| 2044A | [Easy Problem](https://codeforces.com/contest/2044/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2044/A%20-%20Easy%20Problem/solution.cpp) |
 | 2156A | [Pizza Time](https://codeforces.com/contest/2156/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2156/A%20-%20Pizza%20Time/solution.cpp) |
 | 2171A | [Shizuku Hoshikawa and Farm Legs](https://codeforces.com/contest/2171/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2171/A%20-%20Shizuku%20Hoshikawa%20and%20Farm%20Legs/solution.cpp) |
 | 2180A | [Carnival Wheel](https://codeforces.com/contest/2180/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2180/A%20-%20Carnival%20Wheel/solution.cpp) |
@@ -80,6 +91,7 @@
 | 2236C | [Omsk Programmers](https://codeforces.com/contest/2236/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2236/C%20-%20Omsk%20Programmers/solution.cpp) |
 | 2237B | [Annoying the Ghost](https://codeforces.com/contest/2237/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2237/B%20-%20Annoying%20the%20Ghost/solution.cpp) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
+| 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.cpp) |
 
 ### constructive algorithms
 
@@ -110,6 +122,9 @@
 |---|---------|------------|----------|
 | 4C | [Registration System](https://codeforces.com/contest/4/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/4/C%20-%20Registration%20System/solution.cpp) |
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.cpp) |
+| 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.cpp) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 
 ### dfs and similar
 
@@ -128,8 +143,15 @@
 | 2225C | [Red-Black Pairs](https://codeforces.com/contest/2225/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2225/C%20-%20Red-Black%20Pairs/solution.cpp) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.cpp) |
 | 2241D | [An Alternative Way](https://codeforces.com/contest/2241/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2241/D%20-%20An%20Alternative%20Way/solution.cpp) |
+| 2242D | [Two Digit Strings](https://codeforces.com/contest/2242/problem/D) | 1600 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/D%20-%20Two%20Digit%20Strings/solution.cpp) |
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.cpp) |
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.cpp) |
+
+### dsu
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 
 ### expression parsing
 
@@ -161,6 +183,8 @@
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/231/A%20-%20Team/solution.cpp) |
 | 1409A | [Yet Another Two Integers Problem](https://codeforces.com/contest/1409/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1409/A%20-%20Yet%20Another%20Two%20Integers%20Problem/solution.cpp) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
 | 1985C | [Good Prefixes](https://codeforces.com/contest/1985/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1985/C%20-%20Good%20Prefixes/solution.cpp) |
 | 2060C | [Game of Mathletes](https://codeforces.com/contest/2060/problem/C) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2060/C%20-%20Game%20of%20Mathletes/solution.cpp) |
 | 2156A | [Pizza Time](https://codeforces.com/contest/2156/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2156/A%20-%20Pizza%20Time/solution.cpp) |
@@ -202,7 +226,10 @@
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.cpp) |
 | 2244B | [Nikita and Books](https://codeforces.com/contest/2244/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/B%20-%20Nikita%20and%20Books/solution.cpp) |
 | 2248A | [You Delete, I Delete](https://codeforces.com/contest/2248/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2248/A%20-%20You%20Delete%2C%20I%20Delete/solution.cpp) |
+| 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.cpp) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.cpp) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 
 ### hashing
 
@@ -251,6 +278,17 @@
 | 2231C | [Chipmunk Theo and Equality](https://codeforces.com/contest/2231/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2231/C%20-%20Chipmunk%20Theo%20and%20Equality/solution.cpp) |
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.cpp) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
+| 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2254/A%20-%20Riptide/solution.cpp) |
+| 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2254/B%20-%20Evanescent/solution.cpp) |
+| 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/A%20-%20Three%20Piles/solution.cpp) |
+| 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.cpp) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
+
+### interactive
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2280B | [Secret String Patterns](https://codeforces.com/contest/2280/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2280/B%20-%20Secret%20String%20Patterns/solution.cpp) |
 
 ### math
 
@@ -271,6 +309,8 @@
 | 1409A | [Yet Another Two Integers Problem](https://codeforces.com/contest/1409/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1409/A%20-%20Yet%20Another%20Two%20Integers%20Problem/solution.cpp) |
 | 1883C | [Raspberries](https://codeforces.com/contest/1883/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1883/C%20-%20Raspberries/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
+| 2044A | [Easy Problem](https://codeforces.com/contest/2044/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2044/A%20-%20Easy%20Problem/solution.cpp) |
 | 2086A | [Cloudberry Jam](https://codeforces.com/contest/2086/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2086/A%20-%20Cloudberry%20Jam/solution.cpp) |
 | 2104A | [Three Decks](https://codeforces.com/contest/2104/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2104/A%20-%20Three%20Decks/solution.cpp) |
 | 2132B | [The Secret Number](https://codeforces.com/contest/2132/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2132/B%20-%20The%20Secret%20Number/solution.cpp) |
@@ -313,6 +353,9 @@
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.cpp) |
 | 2244B | [Nikita and Books](https://codeforces.com/contest/2244/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/B%20-%20Nikita%20and%20Books/solution.cpp) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
+| 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.cpp) |
+| 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/A%20-%20Three%20Piles/solution.cpp) |
 
 ### number theory
 
@@ -343,6 +386,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 34B | [Sale](https://codeforces.com/contest/34/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/34/B%20-%20Sale/solution.cpp) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
 | 2060C | [Game of Mathletes](https://codeforces.com/contest/2060/problem/C) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2060/C%20-%20Game%20of%20Mathletes/solution.cpp) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2167/A%20-%20Square%3F/solution.cpp) |
 | 2195B | [Heapify 1](https://codeforces.com/contest/2195/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2195/B%20-%20Heapify%201/solution.cpp) |
@@ -353,6 +397,7 @@
 | 2238A | [Another Puzzle from Papyrus](https://codeforces.com/contest/2238/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2238/A%20-%20Another%20Puzzle%20from%20Papyrus/solution.cpp) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/A%20-%20Bigrams/solution.cpp) |
 | 2244B | [Nikita and Books](https://codeforces.com/contest/2244/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/B%20-%20Nikita%20and%20Books/solution.cpp) |
+| 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2254/A%20-%20Riptide/solution.cpp) |
 
 ### strings
 
@@ -371,13 +416,18 @@
 | 2180B | [Ashmal](https://codeforces.com/contest/2180/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2180/B%20-%20Ashmal/solution.cpp) |
 | 2236B | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2236/B%20-%20Tatar%20TV%20Show/solution.cpp) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/A%20-%20Bigrams/solution.cpp) |
+| 2242D | [Two Digit Strings](https://codeforces.com/contest/2242/problem/D) | 1600 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/D%20-%20Two%20Digit%20Strings/solution.cpp) |
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.cpp) |
+| 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2254/B%20-%20Evanescent/solution.cpp) |
+| 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.cpp) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 
 ### two pointers
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2060C | [Game of Mathletes](https://codeforces.com/contest/2060/problem/C) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2060/C%20-%20Game%20of%20Mathletes/solution.cpp) |
+| 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2254/B%20-%20Evanescent/solution.cpp) |
 
 ---
 
