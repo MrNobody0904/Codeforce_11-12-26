@@ -1,0 +1,33 @@
+def solve():
+    n = int(input())
+    s = list(input().strip())
+ 
+    ans = 0
+ 
+    while True:
+        mx = None
+ 
+        for i in range(n // 2):
+            j = n - 1 - i
+ 
+            if s[i] != s[j]:
+                ch = max(s[i], s[j])
+                if mx is None or ch > mx:
+                    mx = ch
+ 
+        if mx is None:
+            break
+ 
+        for i in range(n):
+            if s[i] == mx:
+                s[i] = chr(ord(mx) - 1)
+ 
+        ans += 1
+ 
+    print(ans)
+ 
+ 
+t = int(input())
+ 
+for _ in range(t):
+    solve()
