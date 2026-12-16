@@ -1,27 +1,154 @@
-<h2><a href="https://codeforces.com/contest/2255/problem/F" target="_blank" rel="noopener noreferrer">2255F — Who Will Witness the End?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 3100 |
-| **Language** | C++17 (GCC 7-32) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 2255F](https://codeforces.com/contest/2255/problem/F) |
-
-## Topics
-`fft` `math`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">F. Who Will Witness the End?</div><div class="time-limit"><div class="property-title">time limit per test</div>2 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p> </p><p>Before her final sortie, Chtholly asks Willem three questions.</p><p>The third is this: when the end finally comes, who will remain to witness it?</p><p>Willem cannot answer her directly. Instead, he draws a circle on the board, calling it the ring of all things, and writes down $$$n$$$ labeled integers $$$a_1,a_2,\ldots,a_n$$$. Every possible order around the ring describes a different way in which the world might reach its end.</p><p>Consider a permutation $$$p_1,p_2,\ldots,p_n$$$ of the integers from $$$1$$$ to $$$n$$$. Place the corresponding numbers on a circle in this order. The weight of the resulting circular arrangement is</p><p>$$$$$$ \prod_{i=1}^{n}(a_{p_i}+a_{p_{i+1}}), $$$$$$</p><p>where $$$p_{n+1}=p_1$$$.</p><p>Two permutations describe the same circular arrangement if one can be obtained from the other by a cyclic shift. Reversing an arrangement does not make it the same arrangement; in other words, reflected arrangements are considered different unless they also coincide after a cyclic shift.</p><p>Find the sum of the weights of all distinct circular arrangements. Since the answer may be large, output it modulo $$$998\,244\,353$$$.</p></div><div class="input-specification"><div class="section-title">Input</div><p>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 10^4$$$). The description of the test cases follows.</p><p>The first line of each test case contains one integer $$$n$$$ ($$$3 \le n \le 2\cdot 10^5$$$) — the number of labeled integers.</p><p>The second line contains $$$n$$$ integers $$$a_1,a_2,\ldots,a_n$$$ ($$$0 \le a_i  \lt  998\,244\,353$$$).</p><p>It is guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$2\cdot 10^5$$$.</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, output one integer — the sum of the weights of all distinct circular arrangements, modulo $$$998\,244\,353$$$.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0033685576181562416" id="id00597914401908258" class="input-output-copier">Copy</div></div><pre data-content="3
-3
-1 2 3
-6
-0 1 0 1 0 1
-10
-114514 1919810 350234 11831 314159265 271828182 123456789 998244352 5201314 23333333
-" id="id0033685576181562416"><div class="test-example-line test-example-line-even test-example-line-0">3</div><div class="test-example-line test-example-line-odd test-example-line-1">3</div><div class="test-example-line test-example-line-odd test-example-line-1">1 2 3</div><div class="test-example-line test-example-line-even test-example-line-2">6</div><div class="test-example-line test-example-line-even test-example-line-2">0 1 0 1 0 1</div><div class="test-example-line test-example-line-odd test-example-line-3">10</div><div class="test-example-line test-example-line-odd test-example-line-3">114514 1919810 350234 11831 314159265 271828182 123456789 998244352 5201314 23333333</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id0032410608829800547" id="id001988535512229852" class="input-output-copier">Copy</div></div><pre data-content="120
-12
-265885269
-" id="id0032410608829800547"><div class="test-example-line test-example-line-odd test-example-line-1">120</div><div class="test-example-line test-example-line-even test-example-line-2">12</div><div class="test-example-line test-example-line-odd test-example-line-3">265885269</div></pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first test case, there are two distinct circular arrangements. They can be represented by the permutations $$$[1,2,3]$$$ and $$$[1,3,2]$$$. Both have weight</p><p>$$$$$$ (1+2)(2+3)(3+1)=60, $$$$$$</p><p>so the answer is $$$120$$$.</p><p>In the second test case, an arrangement has nonzero weight only if zeros and ones alternate around the circle. There are</p><p>$$$$$$ \frac{2\cdot3!\cdot3!}{6}=12 $$$$$$</p><p>such circular arrangements: the factor $$$2$$$ chooses whether a linear representative starts with a zero or a one, and division by $$$6$$$ identifies cyclic shifts. Each arrangement has weight $$$1$$$. All other arrangements have weight $$$0$$$, so the answer is $$$12$$$.</p></div>
+#include <bits/stdc++.h>
+using namespace std;
+typedef long long ll;
+typedef unsigned long long ull;
+typedef vector<ll> poly;
+const ll MOD = 998244353;
+// Taking the help from the claude agent
+ll pw(ll b, ll e) {
+    ll r = 1; b %= MOD; if (b < 0) b += MOD;
+    while (e) { if (e & 1) r = r * b % MOD; b = b * b % MOD; e >>= 1; }
+    return r;
+}
+ 
+const int LOGMAX = 20;
+static unsigned rt[1 << LOGMAX];
+void initRoots() {
+    rt[0] = 1; rt[1] = 1;
+    for (int k = 2; k < (1 << LOGMAX); k *= 2) {
+        ll z = pw(3, (MOD - 1) / (2 * k));
+        for (int i = k; i < 2 * k; i++)
+            rt[i] = (i & 1) ? (ull)rt[i / 2] * z % MOD : rt[i / 2];
+    }
+}
+ 
+void ntt(vector<unsigned> &a) {
+    int n = a.size();
+    int L = __builtin_ctz(n);
+    static vector<int> rev;
+    rev.assign(n, 0);
+    for (int i = 0; i < n; i++) rev[i] = (rev[i / 2] | (i & 1) << L) / 2;
+    for (int i = 0; i < n; i++) if (i < rev[i]) swap(a[i], a[rev[i]]);
+    for (int k = 1; k < n; k *= 2) {
+        for (int i = 0; i < n; i += 2 * k) {
+            unsigned *p = &a[i], *q = &a[i + k];
+            const unsigned *r = &rt[k];
+            for (int j = 0; j < k; j++) {
+                unsigned x = p[j];
+                unsigned z = (ull)r[j] * q[j] % MOD;
+                q[j] = x >= z ? x - z : x + MOD - z;
+                unsigned s = x + z;
+                p[j] = s >= MOD ? s - MOD : s;
+            }
+        }
+    }
+}
+ 
+poly mul(const poly &a, const poly &b) {
+    if (a.empty() || b.empty()) return {};
+    int need = a.size() + b.size() - 1;
+    if (min(a.size(), b.size()) <= 16) {
+        poly r(need, 0);
+        for (size_t i = 0; i < a.size(); i++)
+            for (size_t j = 0; j < b.size(); j++)
+                r[i + j] = (r[i + j] + a[i] * b[j]) % MOD;
+        return r;
+    }
+    int sz = 1;
+    while (sz < need) sz <<= 1;
+    vector<unsigned> fa(sz, 0), fb(sz, 0);
+    for (size_t i = 0; i < a.size(); i++) fa[i] = a[i];
+    for (size_t i = 0; i < b.size(); i++) fb[i] = b[i];
+    ntt(fa); ntt(fb);
+    ull inv = pw(sz, MOD - 2);
+    for (int i = 0; i < sz; i++) fa[i] = (ull)fa[i] * fb[i] % MOD * inv % MOD;
+    reverse(fa.begin() + 1, fa.end());
+    ntt(fa);
+    poly r(need);
+    for (int i = 0; i < need; i++) r[i] = fa[i];
+    return r;
+}
+ 
+vector<ll> a;
+poly prodLin(int l, int r) {
+    if (r - l <= 16) {
+        poly res{1};
+        for (int i = l; i < r; i++) {
+            poly nw(res.size() + 1, 0);
+            for (size_t j = 0; j < res.size(); j++) {
+                nw[j] = (nw[j] + res[j] * a[i]) % MOD;
+                nw[j + 1] = (nw[j + 1] + MOD - res[j]) % MOD;
+            }
+            res = nw;
+        }
+        return res;
+    }
+    int m = (l + r) / 2;
+    return mul(prodLin(l, m), prodLin(m, r));
+}
+ 
+const int MX = 400010;
+ll fact[MX], ifact[MX];
+ 
+// g(x) = f(x + c)
+poly shiftPoly(const poly &f, ll c) {
+    int N = f.size() - 1;
+    poly A(N + 1), B(N + 1);
+    for (int i = 0; i <= N; i++) A[N - i] = f[i] * fact[i] % MOD;
+    ll cp = 1;
+    for (int d = 0; d <= N; d++) {
+        B[d] = cp * ifact[d] % MOD;
+        cp = cp * c % MOD;
+    }
+    poly C = mul(A, B);
+    poly g(N + 1);
+    for (int l = 0; l <= N; l++) g[l] = C[N - l] * ifact[l] % MOD;
+    return g;
+}
+ 
+int main() {
+    initRoots();
+    fact[0] = 1;
+    for (int i = 1; i < MX; i++) fact[i] = fact[i - 1] * i % MOD;
+    ifact[MX - 1] = pw(fact[MX - 1], MOD - 2);
+    for (int i = MX - 1; i > 0; i--) ifact[i - 1] = ifact[i] * i % MOD;
+ 
+    int t;
+    scanf("%d", &t);
+    ll inv2 = (MOD + 1) / 2, inv4 = pw(4, MOD - 2);
+    while (t--) {
+        int n;
+        scanf("%d", &n);
+        a.assign(n, 0);
+        for (auto &x : a) scanf("%lld", &x);
+        poly q = prodLin(0, n); // size n+1
+        vector<ll> u(n + 1);
+        ll sgn = (n % 2 == 0) ? 1 : MOD - 1;
+        for (int i = 0; i <= n; i++) u[i] = sgn * q[i] % MOD * q[n - i] % MOD;
+        if (n % 2 == 0) u[n / 2] = q[n / 2] * q[n / 2] % MOD;
+        poly A(n + 1), B(n + 1);
+        for (int i = 0; i <= n; i++) {
+            A[i] = u[i] * fact[n - i] % MOD;
+            B[i] = ifact[i] * ((i & 1) ? MOD - 1 : 1) % MOD;
+        }
+        poly C = mul(A, B);
+        poly U(n + 1);
+        for (int c = 0; c <= n; c++) U[c] = C[c] * ifact[n - c] % MOD;
+        poly phi = shiftPoly(U, inv2);
+        int E = n / 2;
+        poly G(E + 1);
+        for (int e = 0; e <= E; e++) G[e] = phi[2 * e];
+        poly H = shiftPoly(G, inv4);
+        ll S = 0;
+        for (int k = 0; k <= E; k++) {
+            ll Fk = H[k];
+            if (k & 1) Fk = (MOD - Fk) % MOD;
+            ll term = Fk * fact[k] % MOD * fact[k] % MOD * ifact[2 * k] % MOD;
+            S = (S + term) % MOD;
+        }
+        ll ans = 2 * fact[n - 1] % MOD * S % MOD;
+        printf("%lld
+", ans);
+    }
+    return 0;
+}
