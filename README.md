@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 147 | 23 |
+| 148 | 24 |
 
 ---
 
@@ -23,13 +23,14 @@
 - [dp](#dp) (10)
 - [dsu](#dsu) (1)
 - [expression parsing](#expression-parsing) (2)
+- [fft](#fft) (1)
 - [games](#games) (4)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (57)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (42)
 - [interactive](#interactive) (1)
-- [math](#math) (66)
+- [math](#math) (67)
 - [number theory](#number-theory) (15)
 - [schedules](#schedules) (2)
 - [sortings](#sortings) (13)
@@ -162,6 +163,12 @@
 |---|---------|------------|----------|
 | 32B | [Borze](https://codeforces.com/contest/32/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/32/B%20-%20Borze/solution.cpp) |
 | 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.cpp) |
+
+### fft
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2255F | [Who Will Witness the End?](https://codeforces.com/contest/2255/problem/F) | 3100 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2255/F%20-%20Who%20Will%20Witness%20the%20End%3F/solution.cpp) |
 
 ### games
 
@@ -362,6 +369,7 @@
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.cpp) |
 | 2244B | [Nikita and Books](https://codeforces.com/contest/2244/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2244/B%20-%20Nikita%20and%20Books/solution.cpp) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
+| 2255F | [Who Will Witness the End?](https://codeforces.com/contest/2255/problem/F) | 3100 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2255/F%20-%20Who%20Will%20Witness%20the%20End%3F/solution.cpp) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.cpp) |
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | 1100 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2276/C%20-%20Subarrays/solution.cpp) |
