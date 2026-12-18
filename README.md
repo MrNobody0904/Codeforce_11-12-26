@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 153 | 24 |
+| 154 | 24 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (25)
+- [brute force](#brute-force) (26)
 - [constructive algorithms](#constructive-algorithms) (22)
 - [data structures](#data-structures) (5)
 - [dfs and similar](#dfs-and-similar) (1)
@@ -26,11 +26,11 @@
 - [fft](#fft) (1)
 - [games](#games) (4)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (60)
+- [greedy](#greedy) (61)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (43)
 - [interactive](#interactive) (1)
-- [math](#math) (69)
+- [math](#math) (70)
 - [number theory](#number-theory) (16)
 - [schedules](#schedules) (2)
 - [sortings](#sortings) (14)
@@ -77,6 +77,7 @@
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
 | 1512A | [Spy Detected!](https://codeforces.com/contest/1512/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1512/A%20-%20Spy%20Detected!/solution.cpp) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.cpp) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1853/A%20-%20Desorting/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
 | 2044A | [Easy Problem](https://codeforces.com/contest/2044/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2044/A%20-%20Easy%20Problem/solution.cpp) |
 | 2156A | [Pizza Time](https://codeforces.com/contest/2156/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2156/A%20-%20Pizza%20Time/solution.cpp) |
@@ -196,6 +197,7 @@
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/231/A%20-%20Team/solution.cpp) |
 | 1409A | [Yet Another Two Integers Problem](https://codeforces.com/contest/1409/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1409/A%20-%20Yet%20Another%20Two%20Integers%20Problem/solution.cpp) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1853/A%20-%20Desorting/solution.cpp) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.cpp) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
@@ -330,6 +332,7 @@
 | 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.cpp) |
 | 1360D | [Buying Shovels](https://codeforces.com/contest/1360/problem/D) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1360/D%20-%20Buying%20Shovels/solution.cpp) |
 | 1409A | [Yet Another Two Integers Problem](https://codeforces.com/contest/1409/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1409/A%20-%20Yet%20Another%20Two%20Integers%20Problem/solution.cpp) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1853/A%20-%20Desorting/solution.cpp) |
 | 1883C | [Raspberries](https://codeforces.com/contest/1883/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1883/C%20-%20Raspberries/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
