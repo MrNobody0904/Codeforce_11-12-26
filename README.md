@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 160 | 25 |
+| 161 | 25 |
 
 ---
 
@@ -27,9 +27,9 @@
 - [fft](#fft) (1)
 - [games](#games) (4)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (64)
+- [greedy](#greedy) (65)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (45)
+- [implementation](#implementation) (46)
 - [interactive](#interactive) (1)
 - [math](#math) (71)
 - [number theory](#number-theory) (16)
@@ -267,6 +267,7 @@
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 
 ### hashing
 
@@ -323,6 +324,7 @@
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/A%20-%20Three%20Piles/solution.cpp) |
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 
 ### interactive
 
