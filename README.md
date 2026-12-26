@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 167 | 26 |
+| 168 | 26 |
 
 ---
 
@@ -29,7 +29,7 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (66)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (48)
+- [implementation](#implementation) (49)
 - [interactive](#interactive) (1)
 - [math](#math) (74)
 - [number theory](#number-theory) (16)
@@ -289,6 +289,7 @@
 | 14A | [Letter](https://codeforces.com/contest/14/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/14/A%20-%20Letter/solution.cpp) |
 | 18C | [Stripe](https://codeforces.com/contest/18/problem/C) | 1200 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/18/C%20-%20Stripe/solution.cpp) |
 | 32B | [Borze](https://codeforces.com/contest/32/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/32/B%20-%20Borze/solution.cpp) |
+| 44A | [Indian Summer](https://codeforces.com/contest/44/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/44/A%20-%20Indian%20Summer/solution.cpp) |
 | 45A | [Codecraft III](https://codeforces.com/contest/45/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/45/A%20-%20Codecraft%20III/solution.cpp) |
 | 46A | [Ball Game](https://codeforces.com/contest/46/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/46/A%20-%20Ball%20Game/solution.cpp) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/59/A%20-%20Word/solution.cpp) |
