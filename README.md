@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 172 | 26 |
+| 173 | 26 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (29)
+- [brute force](#brute-force) (30)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (26)
 - [data structures](#data-structures) (6)
@@ -27,9 +27,9 @@
 - [fft](#fft) (1)
 - [games](#games) (6)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (67)
+- [greedy](#greedy) (68)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (50)
+- [implementation](#implementation) (51)
 - [interactive](#interactive) (1)
 - [math](#math) (76)
 - [number theory](#number-theory) (16)
@@ -99,6 +99,7 @@
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.cpp) |
 | 2258B1 | [Carrot Chopdown (Easy Version)](https://codeforces.com/contest/2258/problem/B1) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2258/B1%20-%20Carrot%20Chopdown%20(Easy%20Version)/solution.cpp) |
 | 2275C | [Unrequited Love](https://codeforces.com/contest/2275/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2275/C%20-%20Unrequited%20Love/solution.cpp) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### combinatorics
@@ -278,6 +279,7 @@
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 
 ### hashing
@@ -338,6 +340,7 @@
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/A%20-%20Three%20Piles/solution.cpp) |
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [PyPy 3-64](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2290/D%20-%20Letters%20Down/solution.txt) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
