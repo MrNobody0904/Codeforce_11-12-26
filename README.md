@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 175 | 26 |
+| 176 | 26 |
 
 ---
 
@@ -29,7 +29,7 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (68)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (53)
+- [implementation](#implementation) (54)
 - [interactive](#interactive) (1)
 - [math](#math) (76)
 - [number theory](#number-theory) (16)
@@ -300,6 +300,7 @@
 | 45A | [Codecraft III](https://codeforces.com/contest/45/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/45/A%20-%20Codecraft%20III/solution.cpp) |
 | 46A | [Ball Game](https://codeforces.com/contest/46/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/46/A%20-%20Ball%20Game/solution.cpp) |
 | 48A | [Rock-paper-scissors](https://codeforces.com/contest/48/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/48/A%20-%20Rock-paper-scissors/solution.cpp) |
+| 52A | [123-sequence](https://codeforces.com/contest/52/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/52/A%20-%20123-sequence/solution.cpp) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/59/A%20-%20Word/solution.cpp) |
 | 61A | [Ultra-Fast Mathematician](https://codeforces.com/contest/61/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/61/A%20-%20Ultra-Fast%20Mathematician/solution.cpp) |
 | 69A | [Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/69/A%20-%20Young%20Physicist/solution.cpp) |
