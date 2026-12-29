@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 178 | 26 |
+| 179 | 26 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (30)
@@ -53,6 +53,7 @@
 |---|---------|------------|----------|
 | undefined460 | [Plural Form of Nouns](https://codeforces.com/contest/undefined/problem/460) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/undefined/460%20-%20Plural%20Form%20of%20Nouns/solution.cpp) |
 | 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.cpp) |
+| 2301D | [Blackboards](https://codeforces.com/contest/2301/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/2301/D%20-%20Blackboards/solution.cpp) |
 
 ### binary search
 
