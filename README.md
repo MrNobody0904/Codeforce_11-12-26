@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 174 | 26 |
+| 175 | 26 |
 
 ---
 
@@ -29,7 +29,7 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (68)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (52)
+- [implementation](#implementation) (53)
 - [interactive](#interactive) (1)
 - [math](#math) (76)
 - [number theory](#number-theory) (16)
@@ -301,6 +301,7 @@
 | 46A | [Ball Game](https://codeforces.com/contest/46/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/46/A%20-%20Ball%20Game/solution.cpp) |
 | 48A | [Rock-paper-scissors](https://codeforces.com/contest/48/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/48/A%20-%20Rock-paper-scissors/solution.cpp) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/59/A%20-%20Word/solution.cpp) |
+| 61A | [Ultra-Fast Mathematician](https://codeforces.com/contest/61/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/61/A%20-%20Ultra-Fast%20Mathematician/solution.cpp) |
 | 69A | [Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/69/A%20-%20Young%20Physicist/solution.cpp) |
 | 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.cpp) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/MrNobody0904/Codeforce_11-12-26/blob/HEAD/118/A%20-%20String%20Task/solution.cpp) |
