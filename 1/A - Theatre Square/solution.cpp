@@ -1,11 +1,26 @@
 #include <bits/stdc++.h>
 using namespace std;
-int main() {
-    long long n, m, a;
-    if (!(cin >> n >> m >> a)) return 0;
-    long long x = (n + a - 1) / a;
-    long long y = (m + a - 1) / a;
-    cout << (x * y) << '
-';
+ 
+int main()
+{
+    long double a, n, m, temp;
+    
+    cout.precision(22);
+    cin >> n >> m >> a;
+    if(m < n)
+    {
+        temp = m;
+        m = n;
+        n = temp;
+    }
+   
+    if(a >= m)
+    {
+        cout << ceil(n/a) << endl;
+    }
+    else
+    {
+        cout << ceil(m/a)*ceil(n/a) << endl;
+    }
     return 0;
 }
