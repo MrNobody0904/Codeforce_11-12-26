@@ -3,21 +3,21 @@
 using namespace std;
  
 int main() {
- 
     int t;
     cin >> t;
     while (t--) {
         int n, k;
         cin >> n >> k;
-        vector < int > a(n);
-        for (int i = 0; i < n; i++)
+        vector < long long > a(n);
+        for (int i = 0; i < n; i++) {
             cin >> a[i];
- 
-        if (k == 1 && !is_sorted(a.begin(), a.end()))
-            cout << "No" << endl;
-        else
+        }
+        vector < long long > c = a;
+        sort(c.begin(), c.end());
+        if (c == a||k>1)
             cout << "Yes" << endl;
- 
- 
+        else
+            cout << "No" << endl;
     }
+ 
 }
